@@ -1,0 +1,13 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.playwright/
+.DS_Store
+.tmp-*
+versions/v0.5.2/node_modules/
+versions/v0.5.2/dist/
+versions/v0.5.2/test-results/
+versions/v0.5.2/portable/bin/
+versions/v0.5.2/portable/packages/
+versions/v0.5.2/portable/test-results/
