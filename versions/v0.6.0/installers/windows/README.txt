@@ -1,0 +1,34 @@
+Decklide v0.6.0 公开预览 — Windows x64 轻量安装包
+==============================================================
+
+本安装包属于 Decklide v0.6.0 公开预览（2026-12-18，GitHub Pre-release）。它是未签名的预览安装器，不是稳定发行物；Gate 0 / P0-B 与正式平台验收仍未关闭。Windows x64 已由所有者手工测试并反馈基本达到要求（未附逐项清单）。
+
+安装
+----
+- 双击 Decklide-0.6.0-preview-windows-x64-setup.exe，按向导安装。默认按当前用户安装到：
+    %LOCALAPPDATA%\Programs\Decklide
+- 安装器创建开始菜单与桌面快捷方式，不要求管理员权限。
+- 本程序未签名，Windows SmartScreen 可能提示“Windows 已保护你的电脑”。请仅在你信任官方来源时选择“更多信息”→“仍要运行”。正式稳定版前应由发布方签名并附发布校验值。
+
+浏览器要求与启动行为
+--------------------
+- 需要 Windows 10/11 x64，以及 Microsoft Edge（Windows 通常自带）或 Google Chrome。
+- 安装版优先用 Chrome 或 Edge 的应用窗口（app mode）打开：
+    http://127.0.0.1:47831/?desktop=1
+- 如果未找到 Chrome/Edge，会回退到系统默认浏览器；非 Chromium 浏览器可能缺少文件夹访问、持久权限或自动刷新能力。也可以从终端指定浏览器：
+    "%LOCALAPPDATA%\Programs\Decklide\decklide.exe" --browser "C:\Program Files\Google\Chrome\Application\chrome.exe"
+- 本地服务只监听 127.0.0.1:47831，只从随包的 web\ 目录提供只读静态文件。请保持该端口可用；它同时决定了浏览器数据的来源。
+- 安装版默认使用你正常的 Chrome/Edge profile，不另建独立 profile。应用本地数据（主题、字体、工作区和文件夹授权）保存在该浏览器来源；不会写入你的 Markdown/媒体目录。
+- 关闭所有带桌面标记的 Decklide 窗口（主窗口及演讲者窗口）后，本地服务器会在约 4 秒内自动退出。正常刷新会重连，不会触发退出。
+
+卸载与诊断
+----------
+- 设置 → 应用 → 已安装的应用 中卸载 Decklide，或运行安装目录中的 uninstall.exe。卸载不会删除浏览器 profile 中的站点数据。
+- 如需重置应用本地数据：可在应用中清除本地数据，或在浏览器中清除 127.0.0.1:47831 的站点数据。
+- 安装目录另附带 decklide-console.exe（带控制台的诊断构建）。在 PowerShell 中运行 decklide-console.exe --no-open --desktop 可查看启动器输出；桌面快捷方式使用的 decklide.exe 是 GUI 子系统，不显示控制台。--no-open 仅用于排查；关闭页面后仍会通过 SSE 停止服务。
+- 如果端口被其他程序占用，启动器会报错退出；如果被另一个 Decklide 实例占用，会尝试打开已有实例。
+- 本安装包不含浏览器运行时；不使用内嵌 Chromium/Electron。
+
+许可
+----
+应用代码按 Apache License 2.0 提供。LICENSE、NOTICE、THIRD_PARTY_NOTICES.md 与 GO-LICENSE.txt 位于安装目录。Windows 安装器由 NSIS 构建；NSIS 运行时许可见安装目录 NSIS-COPYING.txt。对应源码为仓库 versions/v0.6.0 目录。对应源码与独立源码归档随同一 GitHub Release（https://github.com/ybtang21c/Decklide/releases/tag/v0.6.0-preview）提供。

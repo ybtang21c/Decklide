@@ -11,3 +11,12 @@ versions/v0.5.2/test-results/
 versions/v0.5.2/portable/bin/
 versions/v0.5.2/portable/packages/
 versions/v0.5.2/portable/test-results/
+versions/v0.6.0/node_modules/
+versions/v0.6.0/dist/
+versions/v0.6.0/test-results/
+versions/v0.6.0/playwright-report/
+versions/v0.6.0/portable/bin/
+versions/v0.6.0/portable/packages/
+versions/v0.6.0/portable/test-results/
+versions/v0.6.0/installers/build/
+versions/v0.6.0/installers/packages/
