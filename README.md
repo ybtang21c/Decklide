@@ -6,6 +6,8 @@ Decklide（旧工作名 DeckUp）是一个本地优先、可离线的只读 Mark
 >
 > v0.6.0 是 **预览版，不是稳定版**：Gate 0 未通过，完整 P0-B/P0 未关闭；安装器未签名（macOS app 仅 ad-hoc 签名）；Windows x64 已由所有者手工测试反馈基本达到要求（未附逐项清单），Linux x64 仍待实机验证；Firefox/Safari 与部分 FSA/PDF 参考验收仍未关闭。v0.6.0 的需求基线是 v0.13.0（含第五、六次修订），**不包含需求 v0.14.0 的 PDF 第一页支持**。
 
+![](screenshot-Decklide-20261218.png)
+
 ## 下载
 
 ### v0.6.0 公开预览
