@@ -1,0 +1,10 @@
+{
+  "app": "Decklide",
+  "version": "0.6.1",
+  "requirementsBaseline": "0.13.0",
+  "themeSchemaVersion": 2,
+  "fontManifestVersion": "1",
+  "dsthemeMappingVersion": "dstheme-import-2026-12-16.1",
+  "decksetThemeMappingVersion": "1",
+  "releaseDate": "2026-12-19"
+}

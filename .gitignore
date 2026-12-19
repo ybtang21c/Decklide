@@ -20,3 +20,12 @@ versions/v0.6.0/portable/packages/
 versions/v0.6.0/portable/test-results/
 versions/v0.6.0/installers/build/
 versions/v0.6.0/installers/packages/
+versions/v0.6.1/node_modules/
+versions/v0.6.1/dist/
+versions/v0.6.1/test-results/
+versions/v0.6.1/playwright-report/
+versions/v0.6.1/portable/bin/
+versions/v0.6.1/portable/packages/
+versions/v0.6.1/portable/test-results/
+versions/v0.6.1/installers/build/
+versions/v0.6.1/installers/packages/

@@ -1,0 +1,90 @@
+/* -------------------------------------------------------------------------- */
+/* Print / PDF                                                                */
+/* -------------------------------------------------------------------------- */
+
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    height: auto !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+
+  #root {
+    display: none !important;
+  }
+
+  .export-stage {
+    display: none !important;
+  }
+
+  .export-stage[data-purpose="print"] {
+    background: #fff !important;
+    display: block !important;
+    height: auto !important;
+    left: auto !important;
+    pointer-events: auto !important;
+    position: static !important;
+    top: auto !important;
+    visibility: visible !important;
+    width: auto !important;
+    z-index: auto !important;
+  }
+
+  .export-stage[data-purpose="print"] .export-slide {
+    break-after: page;
+    display: block !important;
+    height: auto !important;
+    overflow: hidden !important;
+    page-break-after: always;
+    width: auto !important;
+  }
+
+  .export-stage[data-purpose="print"] .export-slide:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+
+  .export-stage[data-purpose="print"] * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .export-stage[data-purpose="print"] .ds-slide {
+    break-inside: avoid;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .export-stage[data-purpose="print"] .ds-slide[data-overflow]::after {
+    display: none !important;
+  }
+
+  .export-stage[data-purpose="print"] .ds-media--video video {
+    display: none !important;
+  }
+
+  .export-stage[data-purpose="print"] .ds-media--video .ds-video-fallback {
+    display: flex !important;
+    height: 100%;
+    min-height: 6em;
+    width: 100%;
+  }
+
+    .export-stage[data-purpose="print"] .ds-media--video .ds-video-fallback-label {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .export-stage[data-purpose="print"] a {
+    text-decoration-skip-ink: none;
+  }
+}
