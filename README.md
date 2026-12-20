@@ -8,6 +8,8 @@ Decklide（旧工作名 DeckUp）是一个本地优先、可离线的只读 Mark
 >
 > 本版与 v0.6.x 都是 **预览版，不是稳定版**：Gate 0 未通过，完整 P0-B/P0 未关闭；安装器未签名（macOS app 仅 ad-hoc 签名）。v0.7.0 的 macOS arm64 安装版已验证内置示例、PDF 与桌面 SSE 生命周期；Windows x64 与 Linux x64 安装包尚未在对应实机运行。所有者此前只对 FR-23 阶段（PDF 补齐前）的 Chrome Web 候选做过手工试用并反馈“测试结果没问题”（未附逐项清单）；PDF/最终候选逐项人工验收、AC-40–AC-43、真实双屏/长期屏保、跨平台与 Deckset PDF 参考验证仍待补。浏览器本地数据改为 `deckup.v0.7.0.*`，不迁移 v0.6.1 及更早版本数据。
 
+![](screenshot-Decklide-20261218.png)
+
 ![Decklide v0.7.0 内置示例界面](./versions/v0.7.0/public/examples/decklide-tour/slides/media/screenshots/04-single.png)
 
 ## 下载
