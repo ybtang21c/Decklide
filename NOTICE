@@ -2,10 +2,13 @@ Decklide
 Copyright 2026 Blueband21c
 
 This repository contains Decklide application source for v0.5.2, v0.6.0,
-v0.6.1 and v0.7.0, licensed under the Apache License, Version 2.0. See
-LICENSE for the full license text. The Apache-2.0 license scope starts
-at v0.5.1; historical DeckUp versions (v0.1.0–v0.5.0) are not included
-and are not relicensed here.
+v0.6.1, v0.7.0, v0.8.0, v0.9.0 and v0.10.0, licensed under the Apache
+License, Version 2.0. v0.5.2 through v0.7.0 were separately released;
+v0.8.0 and v0.9.0 are source history without separate releases; v0.10.0
+is the current unsigned GitHub Pre-release. See LICENSE for the full
+license text. The Apache-2.0 license scope starts at v0.5.1; historical
+DeckUp versions (v0.1.0–v0.5.0) are not included and are not relicensed
+here.
 
 Bundled third-party components, fonts, MathJax, and PDF.js data and their
 licenses are listed in each version's docs/THIRD_PARTY_NOTICES.md, public/licenses/

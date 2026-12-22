@@ -1,0 +1,74 @@
+{
+  "creationDate": 1,
+  "importDate": 2,
+  "type": 1,
+  "name": "Synthetic Studio Theme",
+  "identifier": "SYNTHETIC-DSTHEME-0001",
+  "baseTheme": {
+    "identifier": "next",
+    "variantIdentifier": "scheme1"
+  },
+  "baseCustomizations": {
+    "__deckset_model_version": 1,
+    "background": {
+      "color": { "red": 0.94, "green": 0.93, "blue": 0.9 }
+    },
+    "text": {
+      "color": { "red": 0.12, "green": 0.16, "blue": 0.2 },
+      "font": { "familyName": "Kaiti SC", "memberName": "Regular", "fullName": "Kaiti SC Regular" },
+      "lineHeight": 1.25,
+      "textScale": 1,
+      "textAlignment": 0
+    },
+    "header": {
+      "color": { "red": 0.55, "green": 0.1, "blue": 0.18 },
+      "font": { "familyName": "Futura", "memberName": "Medium", "fullName": "Futura-Medium" },
+      "lineHeight": 1,
+      "textScale": 1.1,
+      "textAlignment": 0,
+      "letterCase": 4
+    },
+    "textEmphasis": {
+      "color": { "red": 0.55, "green": 0.1, "blue": 0.18 },
+      "font": { "familyName": "Synthetic Unknown Serif", "memberName": "Italic", "fullName": "SyntheticUnknownSerif-Italic" },
+      "lineHeight": 1,
+      "textScale": 1,
+      "textAlignment": 0
+    },
+    "link": {
+      "color": { "red": 0.08, "green": 0.28, "blue": 0.75 },
+      "font": { "familyName": "Baskerville", "memberName": "Regular", "fullName": "Baskerville" },
+      "lineHeight": 1,
+      "textScale": 1,
+      "underlineStyle": 1
+    },
+    "list": {
+      "color": { "red": 0.1, "green": 0.1, "blue": 0.1 },
+      "alignment": 0,
+      "bulletCharacter": "→",
+      "bulletIndent": 18,
+      "orderedBulletIndent": 24,
+      "bulletCharacterColor": { "red": 0.55, "green": 0.1, "blue": 0.18 }
+    },
+    "quote": {
+      "quoteColor": { "red": 0.35, "green": 0.3, "blue": 0.25 },
+      "quoteTextScale": 0.75,
+      "quoteTextAlignment": 2,
+      "quoteLineHeight": 1,
+      "quoteFont": { "familyName": "Baskerville", "memberName": "Italic", "fullName": "Baskerville-Italic" },
+      "quoteAuthorColor": { "red": 0.55, "green": 0.1, "blue": 0.18 },
+      "quoteAuthorTextScale": 1,
+      "quoteAuthorTextAlignment": 2,
+      "quoteAuthorLineHeight": 1,
+      "quoteAuthorFont": { "familyName": "Apple Chancery", "memberName": "Chancery", "fullName": "Apple-Chancery" }
+    },
+    "slideNumber": {
+      "color": { "red": 0.4, "green": 0.4, "blue": 0.4 },
+      "textAlignment": 1,
+      "textScale": 1.2,
+      "lineHeight": 1.4
+    }
+  },
+  "customizations": {},
+  "note": "original synthetic fixture for DeckUp tests"
+}
