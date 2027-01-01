@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4ead7"/>
+  <rect x="70" y="70" width="300" height="310" rx="34" fill="#dd9c57"/>
+  <circle cx="520" cy="160" r="108" fill="#5c7b70"/>
+  <rect x="430" y="290" width="294" height="86" rx="20" fill="#b8c6ae"/>
+  <text x="402" y="404" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#3f3429">NAV</text>
+</svg>

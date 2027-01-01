@@ -2,35 +2,36 @@
 
 Decklide（旧工作名 DeckUp）是一个本地优先、可离线的只读 Markdown/Deckset 幻灯片查看器。你在外部 Markdown 编辑器中写作，Decklide 负责实时查看、全片网格、单页/放映、演讲者窗口与离线导出；默认不上传文件，也不需要账号。
 
-> **当前公开预览：v0.10.0。** 最新 GitHub Pre-release 为 [Decklide v0.10.0 预览](https://github.com/ybtang21c/Decklide/releases/tag/v0.10.0-preview)。公开仓库同时保留 v0.8.0、v0.9.0、v0.10.0 源码（v0.8.0/v0.9.0 未单独发布）；上一版公开预览 [v0.7.0](https://github.com/ybtang21c/Decklide/releases/tag/v0.7.0-preview) 与更早的 v0.6.1、v0.6.0、v0.5.2 发布及源码继续保留。
+> **当前公开预览：v0.11.0。** 最新 GitHub Pre-release 为 [Decklide v0.11.0 预览](https://github.com/ybtang21c/Decklide/releases/tag/v0.11.0-preview)。当前公开仓库保留 v0.5.2–v0.11.0 的源码；v0.8.0/v0.9.0 是未单独发布的源码历史，上一版公开预览为 [v0.10.0](https://github.com/ybtang21c/Decklide/releases/tag/v0.10.0-preview)，更早的 v0.7.0、v0.6.1、v0.6.0、v0.5.2 发布及源码继续保留。
 >
-> **v0.10.0 基于完整需求基线 v0.18.0。** 在继承 v0.7.0 的本地 PDF 首页（FR-22）、演示可靠性（FR-23）、v0.8.0 的演讲者幻灯片导航（FR-24）和 v0.9.0 的多屏默认布局/Esc/X（FR-25）之上，新增 **FR-26 源文件画幅预设与自定义比例**：只扩展 Markdown 的整篇 `aspect-ratio`，保留 16:10、16:9、4:3、1:1、4:5，新增 3:4，并接受任意正整数 `宽:高`（1:4–4:1，含边界），不支持小数、像素尺寸、逐页画幅或应用内比例界面；应用继续严格只读。本地数据使用 `deckup.v0.10.0.*`，不迁移旧版本数据。
+> **v0.11.0 基于完整需求基线 v0.19.0。** 在 v0.10.0 的 FR-26 源文件画幅、v0.9.0 的多屏布局、v0.8.0 的演讲者导航和 v0.7.0 的本地 PDF 首页/演示可靠性基础上，新增 **FR-27 渲染场景复用与首帧稳定**、**FR-28 文件访问权限状态与显式重新授权**，并将 **Vivaldi** 纳入 macOS/Windows/Linux 正式支持目标（安装版固定按 Chrome → Edge → Chromium → Vivaldi 选择）。应用继续严格只读、离线优先、无账号；本地数据使用 `deckup.v0.11.0.*`，不迁移旧版本数据。
 >
-> 本版与 v0.6.x/v0.7.0 都是 **预览版，不是稳定版**：Gate 0 未通过，完整 P0-B/P0 未关闭；安装器未签名（macOS app 仅 ad-hoc 签名）。v0.10.0 的自动化、便携包 E2E、安装器结构/内容检查与 macOS DMG/PKG 健康验证通过；Windows x64 与 Linux x64 安装包尚未在对应实机运行，v0.9.0 与 v0.10.0 也尚未经所有者逐项人工验收。便携包 E2E 在隔离端口 47832 通过（本机旧 v0.7.0 实例占用默认端口 47831，默认端口冒烟未重跑）。v0.8.0/v0.9.0 是未单独发布的源码历史。
+> v0.11.0 与更早版本一样是 **未签名预览版，不是稳定版**：Gate 0 未通过，完整 P0-B/P0 未关闭；安装器未签名（macOS app 仅 ad-hoc 签名）。Vitest 219/219、标准 Web E2E 70/70、构建后的便携包 E2E 70/70（隔离端口 47832）、生产构建 706 项 PWA 预缓存、Go 测试/vet 与安装包结构/内容检查通过。Windows x64 与 Linux x64 安装器尚未在对应实机安装或运行；真实文件选择器/权限提示、快速重开与长时间闲置、Vivaldi 三平台、五个安装器在目标平台的完整可见窗口走查仍未完成。所有者于 2027-01-01 安装 v0.11.0 后反馈实际效果符合要求并授权发布；该反馈未附逐项 AC 验收清单。
 
 ![](screenshot-Decklide-20261218.png)
 
-![Decklide v0.10.0 内置示例界面](./versions/v0.10.0/public/examples/decklide-tour/slides/media/screenshots/04-single.png)
+![Decklide v0.11.0 内置示例界面](./versions/v0.11.0/public/examples/decklide-tour/slides/media/screenshots/04-single.png)
 
 ## 下载
 
-### v0.10.0 公开预览
+### v0.11.0 公开预览
 
-[GitHub Release v0.10.0-preview](https://github.com/ybtang21c/Decklide/releases/tag/v0.10.0-preview) 提供 15 个资产：
+[GitHub Release v0.11.0-preview](https://github.com/ybtang21c/Decklide/releases/tag/v0.11.0-preview) 提供 15 个资产：
 
-- Windows x64 安装器：`Decklide-0.10.0-preview-windows-x64-setup.exe`
-- macOS Apple Silicon 安装器：`Decklide-0.10.0-preview-macos-arm64.dmg`、`.pkg`
-- Linux x64 安装器：`Decklide-0.10.0-preview-linux-x64.deb`、`.rpm`
-- macOS arm64 便携包：`decklide-portable_0.10.0-preview_darwin_arm64.zip`
-- 源码归档：`decklide-v0.10.0-preview-source.tar.gz`（包含 `versions/v0.10.0` 与对应验收证据）
-- 7 个资产的 `.sha256` 校验文件与 `Decklide-v0.10.0-preview-SHA256SUMS.txt`
+- Windows x64 安装器：`Decklide-0.11.0-preview-windows-x64-setup.exe`
+- macOS Apple Silicon 安装器：`Decklide-0.11.0-preview-macos-arm64.dmg`、`.pkg`
+- Linux x64 安装器：`Decklide-0.11.0-preview-linux-x64.deb`、`.rpm`
+- macOS arm64 便携包：`decklide-portable_0.11.0-preview_darwin_arm64.zip`
+- 源码归档：`decklide-v0.11.0-preview-source.tar.gz`（包含 `versions/v0.11.0` 与对应验收证据）
+- 7 个资产的 `.sha256` 校验文件与 `Decklide-v0.11.0-preview-SHA256SUMS.txt`
 
-只从本仓库的官方 Release 下载并核对 `.sha256`；不要对来源不明的未签名包执行 Gatekeeper/SmartScreen 放行。安装器不内置浏览器，需要目标系统已有 Chrome/Edge/Chromium；运行前请阅读 [v0.10.0 安装器说明](./versions/v0.10.0/installers/README.md) 与 [v0.10.0 便携包说明](./versions/v0.10.0/portable/README.md)。
+只从本仓库的官方 Release 下载并核对 `.sha256`；不要对来源不明的未签名包执行 Gatekeeper/SmartScreen 放行。安装器不内置浏览器，需要目标系统已有 Chrome/Edge/Chromium/Vivaldi；运行前请阅读 [v0.11.0 安装器说明](./versions/v0.11.0/installers/README.md) 与 [v0.11.0 便携包说明](./versions/v0.11.0/portable/README.md)。
 
-**内置示例：** 开始页的 **内置示例** 直接打开完整的 `01-快速开始.md` 工作区，顶部 **文档菜单** 可切到 `02-命令与版式地图.md`。完整示例源码位于 [`versions/v0.10.0/public/examples/decklide-tour/`](./versions/v0.10.0/public/examples/decklide-tour/)，并随安装版安装到 app/安装目录的 `examples/decklide-tour/`；便携包中位于 `examples/decklide-tour/`。使用说明和 10 张实机截图见 [示例 README](./versions/v0.10.0/public/examples/decklide-tour/README.md)。
+**内置示例：** 开始页的 **内置示例** 直接打开完整的 `01-快速开始.md` 工作区，顶部 **文档菜单** 可切到 `02-命令与版式地图.md`。完整示例源码位于 [`versions/v0.11.0/public/examples/decklide-tour/`](./versions/v0.11.0/public/examples/decklide-tour/)，并随安装版安装到 app/安装目录的 `examples/decklide-tour/`；便携包中位于 `examples/decklide-tour/`。使用说明和 10 张实机截图见 [示例 README](./versions/v0.11.0/public/examples/decklide-tour/README.md)。
 
-### 早期公开预览
+### 以往公开预览
 
+- [v0.10.0-preview](https://github.com/ybtang21c/Decklide/releases/tag/v0.10.0-preview)：源文件画幅预设与自定义比例。
 - [v0.7.0-preview](https://github.com/ybtang21c/Decklide/releases/tag/v0.7.0-preview)：本地 PDF 首页、演示可靠性与跨系统安装器。
 - [v0.6.1-preview](https://github.com/ybtang21c/Decklide/releases/tag/v0.6.1-preview)：v0.6.0 兼容性补丁，完整入门示例内置。
 - [v0.6.0-preview](https://github.com/ybtang21c/Decklide/releases/tag/v0.6.0-preview)：Deckset 2.1.1 图片命令兼容与首版跨系统安装器。
@@ -38,21 +39,22 @@ Decklide（旧工作名 DeckUp）是一个本地优先、可离线的只读 Mark
 
 ## 目录
 
-- `versions/v0.10.0/`：当前公开预览源码、测试/夹具、内置示例、安装器与便携包脚本及版本文档（完整需求基线 v0.18.0；FR-26 画幅 + 继承 FR-22–FR-25）。
+- `versions/v0.11.0/`：当前公开预览源码、测试/夹具、内置示例、安装器与便携包脚本及版本文档（完整需求基线 v0.19.0；FR-27/FR-28 + Vivaldi + 继承 FR-22–FR-26）。
+- `versions/v0.10.0/`：上一版公开预览（完整需求基线 v0.18.0；FR-26 画幅 + 继承 FR-22–FR-25）。
 - `versions/v0.9.0/`：未单独发布的源码历史（需求基线 v0.17.0；FR-25 多屏布局/Esc/X 与 FR-02 增补）。
 - `versions/v0.8.0/`：未单独发布的源码历史（需求基线 v0.16.0；FR-24 演讲者幻灯片导航）。
-- `versions/v0.7.0/`：上一版公开预览（完整需求基线 v0.15.0；FR-22/FR-23）。
+- `versions/v0.7.0/`：更早公开预览（完整需求基线 v0.15.0；FR-22/FR-23）。
 - `versions/v0.6.1/`、`versions/v0.6.0/`、`versions/v0.5.2/`：更早公开预览。
 - `LICENSE` / `NOTICE`：Apache License 2.0 与版权/第三方声明说明。
 
-本仓库保留 **v0.5.2、v0.6.0、v0.6.1、v0.7.0、v0.8.0、v0.9.0、v0.10.0** 的源码、文档、许可证和项目自制测试夹具。v0.10.0 的 `public/examples/` 是官方入门示例；v0.1.0–v0.5.1 历史版本、`example/` 顶层用户参考素材、`.tooling`、构建/测试产物（`dist`、`node_modules`、安装器/便携包二进制、`docs/evidence`）与项目内部治理记录（需求/Gate 0/发布决策等）不在此仓库中；版本文档中的 `docs/evidence` 或其他项目级链接可能指向这些未随本仓库公开的记录。Release 源码归档包含 v0.10.0 的 `docs/evidence` 验收证据。
+本仓库保留 **v0.5.2、v0.6.0、v0.6.1、v0.7.0、v0.8.0、v0.9.0、v0.10.0、v0.11.0** 的源码、文档、许可证和项目自制测试夹具。v0.11.0 的 `public/examples/` 是官方入门示例；v0.1.0–v0.5.1 历史版本、`example/` 顶层用户参考素材、`.tooling`、构建/测试产物（`dist`、`node_modules`、安装器/便携包二进制、`docs/evidence`）与项目内部治理记录（需求/Gate 0/发布决策等）不在此仓库中；版本文档中的 `docs/evidence` 或其他项目级链接可能指向这些未随本仓库公开的记录。Release 源码归档包含 v0.11.0 的 `docs/evidence` 验收证据。
 
 ## 构建与测试
 
-v0.10.0：
+v0.11.0：
 
 ```bash
-cd versions/v0.10.0
+cd versions/v0.11.0
 npm ci
 npm test
 npm run build
@@ -69,7 +71,7 @@ DECKUP_CHROMIUM_PATH="/path/to/Google Chrome" \
 便携启动器与安装器：
 
 ```bash
-cd versions/v0.10.0
+cd versions/v0.11.0
 # 便携包（默认 darwin/arm64 示例）
 cd portable
 ./scripts/build-launchers.sh
@@ -79,10 +81,21 @@ cd ..
 installers/scripts/build-all.sh
 ```
 
-需要 Node.js ≥ 22.12、Go（构建验证使用 Go 1.27.4）及对应平台打包工具。v0.10.0 的 E2E 与便携冒烟使用仓库内 `versions/v0.10.0/public/examples/`，不需要外部示例目录。v0.10.0 的轻量安装器另需 NSIS/nfpm、macOS 的 `pkgbuild`/`hdiutil` 与 7-Zip，详见 [安装器说明](./versions/v0.10.0/installers/README.md)。v0.9.0/v0.8.0/v0.7.0 等使用相同步骤，将目录改为对应版本即可。
+需要 Node.js ≥ 22.12、Go（构建验证使用 Go 1.27.4）及对应平台打包工具。v0.11.0 的安装器另需 NSIS/nfpm、macOS 的 `pkgbuild`/`hdiutil` 与 7-Zip，详见 [安装器说明](./versions/v0.11.0/installers/README.md)。v0.10.0、v0.9.0、v0.8.0、v0.7.0 等使用相同步骤，将目录改为对应版本即可。
 
 ## 文档
 
+- [v0.11.0 应用说明](./versions/v0.11.0/README.md)
+- [v0.11.0 FR-27 渲染场景复用与首帧稳定](./versions/v0.11.0/docs/FR-27.md)
+- [v0.11.0 FR-28 文件权限状态与重新授权](./versions/v0.11.0/docs/FR-28.md)
+- [v0.11.0 Vivaldi 支持记录](./versions/v0.11.0/docs/VIVALDI.md)
+- [v0.11.0 验证记录](./versions/v0.11.0/docs/TESTING.md)
+- [v0.11.0 需求覆盖矩阵](./versions/v0.11.0/docs/REQUIREMENTS-COVERAGE.md)
+- [v0.11.0 架构说明](./versions/v0.11.0/docs/ARCHITECTURE.md)
+- [v0.11.0 安装器说明](./versions/v0.11.0/installers/README.md)
+- [v0.11.0 便携包说明](./versions/v0.11.0/portable/README.md)
+- [v0.11.0 第三方声明](./versions/v0.11.0/docs/THIRD_PARTY_NOTICES.md)
+- [v0.11.0 入门示例](./versions/v0.11.0/public/examples/decklide-tour/README.md)
 - [v0.10.0 应用说明](./versions/v0.10.0/README.md)
 - [v0.10.0 FR-26 源文件画幅实现记录](./versions/v0.10.0/docs/FR-26.md)
 - [v0.10.0 FR-25 多屏布局/键盘控制](./versions/v0.10.0/docs/FR-25.md)
@@ -106,7 +119,7 @@ installers/scripts/build-all.sh
 
 ## 许可
 
-应用代码自 v0.5.1 起按 **Apache License 2.0** 提供；本仓库 v0.10.0、v0.9.0、v0.8.0、v0.7.0、v0.6.1、v0.6.0 与 v0.5.2 的版权署名为 **Copyright 2026 Blueband21c**。见 [LICENSE](./LICENSE)、[NOTICE](./NOTICE) 与 [v0.10.0 第三方声明](./versions/v0.10.0/docs/THIRD_PARTY_NOTICES.md)。历史版本 v0.1.0–v0.5.0 不包含在本仓库中，也不在本许可声明中重新声明。
+应用代码自 v0.5.1 起按 **Apache License 2.0** 提供；本仓库 v0.11.0、v0.10.0、v0.9.0、v0.8.0、v0.7.0、v0.6.1、v0.6.0 与 v0.5.2 的版权署名为 **Copyright 2026 Blueband21c**。见 [LICENSE](./LICENSE)、[NOTICE](./NOTICE) 与 [v0.11.0 第三方声明](./versions/v0.11.0/docs/THIRD_PARTY_NOTICES.md)。历史版本 v0.1.0–v0.5.0 不包含在本仓库中，也不在本许可声明中重新声明。
 
 PDF.js、CMap/Foxit 标准字体、ICC 与 Arimo 等 PDF 渲染数据的许可见各版本 `public/licenses/` 与 `public/pdfjs/README.txt`；不同版本的具体声明以各版本 `docs/THIRD_PARTY_NOTICES.md` 为准。
 
