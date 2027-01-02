@@ -74,3 +74,12 @@ versions/v0.11.0/portable/packages/
 versions/v0.11.0/portable/test-results/
 versions/v0.11.0/installers/build/
 versions/v0.11.0/installers/packages/
+versions/v0.12.0/node_modules/
+versions/v0.12.0/dist/
+versions/v0.12.0/test-results/
+versions/v0.12.0/playwright-report/
+versions/v0.12.0/portable/bin/
+versions/v0.12.0/portable/packages/
+versions/v0.12.0/portable/test-results/
+versions/v0.12.0/installers/build/
+versions/v0.12.0/installers/packages/

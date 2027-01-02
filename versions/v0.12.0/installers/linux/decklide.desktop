@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Decklide
+Name[zh_CN]=Decklide
+Comment=Local-first, read-only Markdown and Deckset presentation viewer
+Comment[zh_CN]=本地优先、只读的 Markdown/Deckset 幻灯片查看器
+Exec=/usr/bin/decklide
+TryExec=/usr/bin/decklide
+Icon=decklide
+Terminal=false
+Categories=Office;Presentation;
+StartupNotify=true
+StartupWMClass=Decklide
